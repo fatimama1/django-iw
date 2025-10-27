@@ -21,6 +21,7 @@ def test_response(as_anon, campaign, url):
     assert set(response) == {
         "id",
         "name",
+        "created_at",
     }
 
 
